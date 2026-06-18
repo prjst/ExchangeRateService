@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExchangeRateService", "ExchangeRateService\ExchangeRateService.csproj", "{B542B074-F3E8-480E-9683-BC3CF08D8D08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExchangeRateServiceHost", "ExchangeRateServiceHost\ExchangeRateServiceHost.csproj", "{ADC03269-2492-4C50-BA09-395D28F47979}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExchangeRateClient", "ExchangeRateClient\ExchangeRateClient.csproj", "{1449249F-DFF0-4CF8-B255-56C575F4228D}"
+	ProjectSection(ProjectDependencies) = postProject
+		{B542B074-F3E8-480E-9683-BC3CF08D8D08} = {B542B074-F3E8-480E-9683-BC3CF08D8D08}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B542B074-F3E8-480E-9683-BC3CF08D8D08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B542B074-F3E8-480E-9683-BC3CF08D8D08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B542B074-F3E8-480E-9683-BC3CF08D8D08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B542B074-F3E8-480E-9683-BC3CF08D8D08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADC03269-2492-4C50-BA09-395D28F47979}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADC03269-2492-4C50-BA09-395D28F47979}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADC03269-2492-4C50-BA09-395D28F47979}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADC03269-2492-4C50-BA09-395D28F47979}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1449249F-DFF0-4CF8-B255-56C575F4228D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1449249F-DFF0-4CF8-B255-56C575F4228D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1449249F-DFF0-4CF8-B255-56C575F4228D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1449249F-DFF0-4CF8-B255-56C575F4228D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2F58B7D1-7C75-4195-8C62-F3244B0B42B3}
+	EndGlobalSection
+EndGlobal

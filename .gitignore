@@ -1,0 +1,17 @@
+.vs/
+.build-output/
+.build-temp/
+.dotnet-home/
+packages/
+
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+ExchangeRateServiceHost/bin/Debug/App_Data/
+ExchangeRateServiceHost/bin/Release/App_Data/
+*.pdb
+*.cache
